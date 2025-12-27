@@ -1,0 +1,30 @@
+{
+   "1": {
+      "name": "Sakthi Ananthan",
+      "age": "32",
+      "course": "web development",
+      "fees": "10000",
+      "address": "Thoothukudi"
+   },
+   "2": {
+      "name": "Senthil",
+      "age": "32",
+      "course": "Tally",
+      "fees": "4000",
+      "address": "Chennai"
+   },
+   "4": {
+      "name": "Vivek",
+      "age": "22",
+      "course": "python",
+      "fees": "5000",
+      "address": "Tirunelveli"
+   },
+   "5": {
+      "name": "Sakthi Ananthan",
+      "age": "21",
+      "course": "Photoshop",
+      "fees": "3000",
+      "address": "Chennai"
+   }
+}
